@@ -1,0 +1,20 @@
+{
+  "region": "Indian Ocean Region",
+  "gdelt_query": "(\"Indian Ocean\" OR \"Bay of Bengal\" OR \"Arabian Sea\") sourcelang:english",
+  "mastodon_instance": "https://mastodon.social",
+  "mastodon_tags": ["IndianOcean", "maritimesecurity"],
+  "rss_feeds": [
+    "https://www.thehindu.com/news/international/feeder/default.rss",
+    "https://feeds.bbci.co.uk/news/world/asia/rss.xml"
+  ],
+  "locations": ["Indian Ocean", "Bay of Bengal", "Arabian Sea", "Sri Lanka", "Maldives", "Andaman", "Hormuz", "Bab-el-Mandeb", "Malacca", "Djibouti", "Chennai", "Red Sea"],
+  "categories": {
+    "maritime_security": ["piracy", "navy", "naval", "warship", "submarine", "hijack", "coast guard"],
+    "trade_disruption": ["shipping", "port", "tanker", "cargo", "blockade", "reroute"],
+    "natural_hazard": ["cyclone", "tsunami", "earthquake", "flood"],
+    "cyber": ["cyberattack", "ransomware", "undersea cable", "outage"],
+    "diplomacy": ["summit", "agreement", "treaty", "talks", "exercise"]
+  },
+  "severity_terms": {"attack": 3, "hijack": 3, "missile": 3, "cyclone": 3, "seized": 2, "blockade": 2, "outage": 2, "warning": 1, "deploy": 1},
+  "source_reliability": {"thehindu.com": "B", "bbc.com": "B", "bbc.co.uk": "B", "mastodon.social": "E"}
+}
