@@ -1,14 +1,14 @@
 # Strategic report (30 days): Indian Ocean Region
 
-Generated 2026-12-23 08:23 UTC from 9 matching items. Automated keyword triage, **not verified intelligence**.
+Generated 2026-12-24 07:46 UTC from 9 matching items. Automated keyword triage, **not verified intelligence**.
 
 ## Week-on-week volume
 
 | Theme | Last 7 d | Previous 7 d | Direction |
 |---|---|---|---|
-| trade disruption | 4 | 0 | up |
-| maritime security | 1 | 0 | up |
+| trade disruption | 3 | 1 | up |
 | natural hazard | 0 | 1 | down |
+| maritime security | 0 | 1 | down |
 
 ## Most mentioned locations
 
