@@ -1,18 +1,19 @@
 # Strategic report (30 days): Indian Ocean Region
 
-Generated 2026-12-29 08:44 UTC from 14 matching items. Automated keyword triage, **not verified intelligence**.
+Generated 2026-12-30 08:25 UTC from 17 matching items. Automated keyword triage, **not verified intelligence**.
 
 ## Week-on-week volume
 
 | Theme | Last 7 d | Previous 7 d | Direction |
 |---|---|---|---|
-| trade disruption | 4 | 4 | flat |
+| trade disruption | 6 | 4 | up |
 | diplomacy | 2 | 0 | up |
-| maritime security | 0 | 1 | down |
+| natural hazard | 1 | 0 | up |
+| maritime security | 1 | 1 | flat |
 
 ## Most mentioned locations
 
-- Hormuz: 6
+- Hormuz: 8
 - Indian Ocean: 5
 - Djibouti: 1
 - Sri Lanka: 1
