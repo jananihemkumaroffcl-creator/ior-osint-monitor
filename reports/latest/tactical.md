@@ -1,9 +1,8 @@
 # Tactical report (24 h): Indian Ocean Region
 
-Generated 2026-12-31 08:27 UTC from 3 matching items. Automated keyword triage, **not verified intelligence**.
+Generated 2027-01-01 08:50 UTC from 2 matching items. Automated keyword triage, **not verified intelligence**.
 
 | Severity | Grade | Type | Location | Headline |
 |---|---|---|---|---|
-| 0 | B | news | Sri Lanka | [In talks with Sri Lanka , India stressed fishermen issue be handled in humanitarian manner : MEA](https://www.thehindu.com/news/national/in-talks-with-sri-lanka-india-stressed-fishermen-issue-be-handled-in-humanitarian-manner-mea/article71873414.ece) |
-| 0 | B | news | Hormuz | [Iran says seven tankers caught fire after hitting naval mines in Hormuz](https://www.thehindu.com/news/international/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875716.ece) |
-| 0 | B | news | Hormuz | [Iran says four tankers on fire after hitting mines in Hormuz](https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece) |
+| 3 | E | social | Hormuz | [Two Indian seafarers are missing after a Liberia-flagged oil tanker carrying 13 Indians was attacked in the Strait of Hormuz, the Indian consulate in Dubai said. https:// english.mathrubhumi.com/news/i ndia/indian-seafarers-missing-oil-tanker-attack-strait-of-hormuz-pti7cgql58b?utm_source=dlvr.it&ut](https://mastodon.social/@Mathrubhumi_English/117883856925043161) |
+| 0 | E | social | Hormuz | [🇮🇷 Fire on two non-compliant tankers in eastern Strait of Hormuz ▪️ Iran's Army Navy reported that, since midday today, two more non-compliant tankers entered a restricted area east of the Strait of Hormuz without the necessary coordination with the Armed Forces of the Islamic Republic of Iran. ▪️ T](https://mastodon.social/@multipolar_report/117881265755218937) |
