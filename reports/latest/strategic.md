@@ -1,6 +1,6 @@
 # Strategic report (30 days): Indian Ocean Region
 
-Generated 2027-01-01 08:50 UTC from 22 matching items. Automated keyword triage, **not verified intelligence**.
+Generated 2027-01-02 08:15 UTC from 21 matching items. Automated keyword triage, **not verified intelligence**.
 
 ## Week-on-week volume
 
@@ -14,7 +14,7 @@ Generated 2027-01-01 08:50 UTC from 22 matching items. Automated keyword triage,
 ## Most mentioned locations
 
 - Hormuz: 12
-- Indian Ocean: 5
+- Indian Ocean: 4
 - Sri Lanka: 2
 - Djibouti: 1
 - Maldives: 1
